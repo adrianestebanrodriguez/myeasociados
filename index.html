@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Grano | Registro INVIMA, HACCP y Asesoría para Empresas de Alimentos</title>
+    <meta name="description"
+        content="Evita sanciones y cierres. Asesoría experta en registros INVIMA, HACCP, BPM y tablas nutricionales. Ingenieros de alimentos online para proteger tu empresa.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Montserrat & Open Sans for Corporate Identity -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Subtle interactive cursor only for desktop -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <nav class="navbar">
+        <!-- Logo Image only as requested -->
+        <img src="logo.png" alt="Al Grano Logo" style="height: 50px;">
+        <div class="nav-links">
+            <a href="#servicios" class="nav-link">Servicios</a>
+            <a href="#porque" class="nav-link">Nuestra Experiencia</a>
+            <a href="#contacto" class="nav-link cta-nav">Solicitar Asesoría</a>
+        </div>
+        <div class="mobile-toggle">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="hero-label"><i class="fa-solid fa-user-secret"></i> AUDITORÍA FANTASMA GRATIS (SOLO HOY)</span>
+            <h1 class="glitch-wrapper"><span class="glitch-text"
+                    data-text="¿TU PLANTA DE ALIMENTOS ES UNA BOMBA DE TIEMPO?">¿TU
+                    PLANTA ES UNA BOMBA DE TIEMPO?</span></h1>
+            <h2 class="hero-sub" style="font-size: 1.25rem; opacity: 0.9;">El 90% de los cierres sanitarios ocurren por
+                <strong>detalles invisibles</strong> que tu ingeniero de planta ignora.
+            </h2>
+            <p>
+                No vendemos registros sanitarios. Vendemos la certeza de que no tendrás que cerrar tus puertas mañana.
+                Descubre los 3 errores fatales que el INVIMA busca con lupa.
+            </p>
+            <div class="hero-actions">
+                <a href="https://wa.me/573017111544?text=Hola,%20quiero%20saber%20cu%C3%A1les%20son%20los%20errores%20fatales%20en%20mi%20planta."
+                    class="btn btn-primary" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> DIAGNOSTICAR MI RIESGO
+                </a>
+                <a href="#quiz-anchor" class="btn btn-secondary" onclick="scrollToQuiz()">HACER TEST DE
+                    VULNERABILIDAD</a>
+            </div>
+        </div>
+        <div class="hero-shape"></div>
+    </header>
+
+    <section id="porque" class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">LA VERDAD OCULTA</span>
+                <h2>LO QUE OTRAS CONSULTORAS NO TE DICEN</h2>
+                <p>La normativa no solo se cumple, se domina. Un solo error en el rotulado puede costar millones en
+                    recalls.</p>
+            </div>
+
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="icon-box"><i class="fa-solid fa-file-signature"></i></div>
+                    <h3>Trámites Sin Fricción</h3>
+                    <p>Olvídate del laberinto burocrático. Gestionamos tus registros ante el INVIMA con la precisión de
+                        quien conoce la ley de memoria.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="icon-box"><i class="fa-solid fa-flask"></i></div>
+                    <h3>Ciencia Exacta</h3>
+                    <p>Tablas nutricionales calculadas al milímetro. Cumplir con el etiquetado frontal no es opcional,
+                        es tu carta de presentación.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="icon-box"><i class="fa-solid fa-user-graduate"></i></div>
+                    <h3>Personal Capacitado</h3>
+                    <p>Transforma a tus operarios en garantes de inocuidad. Capacitación continua que se refleja en la
+                        calidad final.</p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section id="quiz-anchor" class="quiz-section">
+        <div class="container">
+            <div class="quiz-container">
+                <div id="quiz-content">
+                    <h3 class="quiz-question">¿Sabes qué busca un inspector del INVIMA en los primeros 5 minutos?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-btn" onclick="checkAnswer(false)">Documentación al día</button>
+                        <button class="quiz-btn" onclick="checkAnswer(true)">Limpieza de rincones ocultos</button>
+                        <button class="quiz-btn" onclick="checkAnswer(false)">Uniformes impecables</button>
+                    </div>
+                </div>
+                <div id="quiz-result" class="quiz-result">
+                    <i class="fa-solid fa-triangle-exclamation"></i> INCORRECTO. Lo primero que miran son los focos de
+                    contaminación cruzada. <br><strong>Tu planta podría estar en riesgo ahora mismo.</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="solution-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">NUESTROS SERVICIOS</span>
+                <h2>SOLUCIONES INTEGRALES PARA LA INDUSTRIA</h2>
+            </div>
+
+            <!-- Service 1 -->
+            <div class="service-row">
+                <div class="service-content">
+                    <h3>TRÁMITES DE REGISTRO INVIMA</h3>
+                    <p>El activo más valioso de tu producto. Nos encargamos de todo el ciclo de vida de tus registros
+                        sanitarios.</p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Obtención, renovación y modificación.</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Respuesta técnica a requerimientos.</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Auditoría previa de cumplimiento.</li>
+                    </ul>
+                </div>
+                <div class="service-visual">
+                    <img src="consulting.png" alt="Asesoría Regulatoria"
+                        style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-lg);">
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-row reverse">
+                <div class="service-content">
+                    <h3>ELABORACIÓN DE TABLAS NUTRICIONALES</h3>
+                    <p>Diseñamos etiquetas que no solo cumplen la norma, sino que comunican transparencia y confianza a
+                        tu consumidor.</p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Análisis teórico y de laboratorio.</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Normativa de sellos de advertencia.</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Revisión de arte final.</li>
+                    </ul>
+                </div>
+                <div class="service-visual">
+                    <img src="inspection.png" alt="Inspección de Alimentos"
+                        style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-lg);">
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-row">
+                <div class="service-content">
+                    <h3>CAPACITACIÓN CONTINUA Y CURSO DE MANIPULACIÓN DE ALIMENTOS</h3>
+                    <p>Elevamos el estándar de tu planta. Formación práctica y certificada para tu equipo de trabajo.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Buenas Prácticas de Manufactura (BPM).</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Manipulación higiénica de alimentos.</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Auditorías internas de calidad.</li>
+                    </ul>
+                </div>
+                <div class="service-visual">
+                    <img src="training.png" alt="Capacitación y Auditoría"
+                        style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CASOS DE ÉXITO</span>
+                <h2>LO QUE DICEN NUESTROS CLIENTES</h2>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/00KdFI78Jn0" title="Mah Alimentos Testimonio"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                    </div>
+                    <h3>Mah Alimentos</h3>
+                    <p class="video-caption">De la incertidumbre a la certificación total.</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/Ap__dLcRqAc" title="Alimentos Piscú Testimonio"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                    </div>
+                    <h3>Alimentos Piscú</h3>
+                    <p class="video-caption">Blindaje sanitario para crecimiento escalable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">RECURSOS ESTRATÉGICOS</span>
+                <h2>CONOCIMIENTO QUE PROTEGE TU CAPITAL</h2>
+            </div>
+            <div class="blog-grid">
+                <!-- Post 1 -->
+                <article class="blog-card">
+                    <div class="blog-img-placeholder" style="background: #e5e7eb; color: #6b7280;">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>5 cosas que debes hacer para evitar multas con el INVIMA</h3>
+                        <p>Ignorar esto te costará más que la asesoría anual.</p>
+                        <a href="https://www.myeasociados.com/multas-con-el-invima/" target="_blank"
+                            class="blog-link">LEER ARTÍCULO <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <!-- Post 2 -->
+                <article class="blog-card">
+                    <div class="blog-img-placeholder" style="background: #e5e7eb; color: #6b7280;">
+                        <i class="fa-solid fa-bottle-water"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>3 errores que te pueden cerrar tu planta de agua envasada</h3>
+                        <p>El sector de bebidas es el más vigilado. ¿Estás listo?</p>
+                        <a href="https://www.myeasociados.com/3-errores-plantas-de-agua-envasada/" target="_blank"
+                            class="blog-link">LEER ARTÍCULO <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <!-- Post 3 -->
+                <article class="blog-card">
+                    <div class="blog-img-placeholder" style="background: #e5e7eb; color: #6b7280;">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Trazabilidad de alimentos: 3 beneficios para tu empresa</h3>
+                        <p>Cómo convertir un requisito legal en eficiencia operativa.</p>
+                        <a href="https://www.myeasociados.com/trazabilidad-de-alimentos/" target="_blank"
+                            class="blog-link">LEER ARTÍCULO <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="https://www.myeasociados.com/blog-empresarios-de-alimentos/" target="_blank"
+                    class="btn btn-secondary">VER TODOS LOS ARTÍCULOS</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="cta-section">
+        <div class="container cta-container">
+            <h2>LLEVA TU EMPRESA AL SIGUIENTE NIVEL DE CUMPLIMIENTO</h2>
+            <p>Agenda una consulta inicial y diagnostiquemos tu situación.</p>
+            <a href="https://wa.me/573017111544?text=Hola,%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios."
+                class="btn btn-white btn-large" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> CONTACTAR AHORA (301 711 1544)
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h4>M&E ASOCIADOS</h4>
+                <p>Ingeniería de alimentos con rigor científico y visión empresarial.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Rápidos</h4>
+                <a href="#servicios">Servicios</a>
+                <a href="#porque">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <a href="https://wa.me/573017111544">+57 301 711 1544</a>
+                <p>Colombia</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2024 M&E Asociados. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- JSON-LD Structured Data for Local SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Al Grano - Asesoría de Alimentos",
+      "image": "https://www.myeasociados.com/logo.png",
+      "@id": "https://www.myeasociados.com",
+      "url": "https://www.myeasociados.com",
+      "telephone": "+573017111544",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CO",
+        "addressRegion": "Bogotá"
+      },
+      "description": "Ingenieros de alimentos online expertos en Registro INVIMA, HACCP, BPM y tablas nutricionales. Evita sanciones y protege tu empresa.",
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    }
+    </script>
+</body>
+
+</html>
